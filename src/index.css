@@ -12,5 +12,9 @@
   border-radius: 5px;
   box-shadow: 5px 5px 5px red;
   width: 500px;
-  margin-left: 200px;
+  margin-left: 500px;
+}
+
+body{
+  background-color: plum;
 }
