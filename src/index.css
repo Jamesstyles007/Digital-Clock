@@ -1,0 +1,16 @@
+ .clock{
+  font-size: 500%;
+  text-align: center;
+  margin-top: 100px;
+  font-family: monospace;
+  font-weight: bolder;
+  text-shadow: 2px 2px 2px rgb(243, 235, 239);
+}
+
+.clock-container{
+  background-color: orange;
+  border-radius: 5px;
+  box-shadow: 5px 5px 5px red;
+  width: 500px;
+  margin-left: 200px;
+}
