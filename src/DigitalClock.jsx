@@ -31,10 +31,13 @@ function DigitalClock(){
     }
     
     return(
+        <div className="flex">
+            <h2 className="title">Digital-Clock</h2>
         <div className="clock-container">
-            <div className="clock">
+          <div className="clock">
                 <span>{formatTime()}</span>
             </div>
+        </div>
         </div>
     )
 }
